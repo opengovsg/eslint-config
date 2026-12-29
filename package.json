@@ -1,7 +1,7 @@
 {
   "name": "@opengovsg/eslint-config",
   "description": "ESLint configs for Open Government Products",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "author": "Open Government Products, GovTech Singapore (https://open.gov.sg)",
   "bugs": {
     "url": "https://github.com/opengovsg/eslint-config/issues"
